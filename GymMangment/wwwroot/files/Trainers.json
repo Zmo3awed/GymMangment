@@ -1,0 +1,142 @@
+[
+  {
+    "HireDate": "2018-09-07",
+    "Speciality": "Nutrition",
+    "Address": {
+      "Building": "12",
+      "City": "Giza",
+      "Street": "Dokki St"
+    },
+    "Name": "Ahmed Mansour",
+    "Email": "ahmed.mansour1@gymtrainer.com",
+    "Phone": "01121819600",
+    "DateOfBirth": "1987-09-20",
+    "Gender": "Male"
+  },
+  {
+    "HireDate": "2023-10-09",
+    "Speciality": "Nutrition",
+    "Address": {
+      "Building": "14",
+      "City": "Tanta",
+      "Street": "El Geish St"
+    },
+    "Name": "Nour Soliman",
+    "Email": "nour.soliman2@gymtrainer.com",
+    "Phone": "01202654235",
+    "DateOfBirth": "1992-02-12",
+    "Gender": "Female"
+  },
+  {
+    "HireDate": "2021-02-13",
+    "Speciality": "StrengthTraining",
+    "Address": {
+      "Building": "6",
+      "City": "Cairo",
+      "Street": "Nasr City St"
+    },
+    "Name": "Sherif Attia",
+    "Email": "sherif.attia3@gymtrainer.com",
+    "Phone": "01518495931",
+    "DateOfBirth": "1989-02-28",
+    "Gender": "Male"
+  },
+  {
+    "HireDate": "2021-11-11",
+    "Speciality": "Yoga",
+    "Address": {
+      "Building": "21",
+      "City": "Giza",
+      "Street": "Haram St"
+    },
+    "Name": "Mariam Shaker",
+    "Email": "mariam.shaker4@gymtrainer.com",
+    "Phone": "01253419283",
+    "DateOfBirth": "1992-05-21",
+    "Gender": "Female"
+  },
+  {
+    "HireDate": "2020-04-24",
+    "Speciality": "Nutrition",
+    "Address": {
+      "Building": "114",
+      "City": "Alexandria",
+      "Street": "Sidi Gaber St"
+    },
+    "Name": "Khaled Ibrahim",
+    "Email": "khaled.ibrahim5@gymtrainer.com",
+    "Phone": "01541395376",
+    "DateOfBirth": "1994-03-09",
+    "Gender": "Male"
+  },
+  {
+    "HireDate": "2024-07-20",
+    "Speciality": "StrengthTraining",
+    "Address": {
+      "Building": "20",
+      "City": "Mansoura",
+      "Street": "El Gomhoria St"
+    },
+    "Name": "Hala Morsy",
+    "Email": "hala.morsy6@gymtrainer.com",
+    "Phone": "01553287101",
+    "DateOfBirth": "1993-10-03",
+    "Gender": "Female"
+  },
+  {
+    "HireDate": "2020-09-04",
+    "Speciality": "Yoga",
+    "Address": {
+      "Building": "59",
+      "City": "Tanta",
+      "Street": "El Geish St"
+    },
+    "Name": "Dina Mansour",
+    "Email": "dina.mansour7@gymtrainer.com",
+    "Phone": "01018451462",
+    "DateOfBirth": "1988-09-25",
+    "Gender": "Female"
+  },
+  {
+    "HireDate": "2022-04-02",
+    "Speciality": "Nutrition",
+    "Address": {
+      "Building": "63",
+      "City": "Tanta",
+      "Street": "El Geish St"
+    },
+    "Name": "Reem Ragab",
+    "Email": "reem.ragab8@gymtrainer.com",
+    "Phone": "01125288095",
+    "DateOfBirth": "1983-06-27",
+    "Gender": "Female"
+  },
+  {
+    "HireDate": "2021-12-10",
+    "Speciality": "StrengthTraining",
+    "Address": {
+      "Building": "68",
+      "City": "Cairo",
+      "Street": "Heliopolis Rd"
+    },
+    "Name": "Hany Mahmoud",
+    "Email": "hany.mahmoud9@gymtrainer.com",
+    "Phone": "01518227824",
+    "DateOfBirth": "1993-04-18",
+    "Gender": "Male"
+  },
+  {
+    "HireDate": "2018-04-03",
+    "Speciality": "Yoga",
+    "Address": {
+      "Building": "30",
+      "City": "Mansoura",
+      "Street": "El Gomhoria St"
+    },
+    "Name": "Yasmin Shaker",
+    "Email": "yasmin.shaker10@gymtrainer.com",
+    "Phone": "01513315098",
+    "DateOfBirth": "1980-02-23",
+    "Gender": "Female"
+  }
+]

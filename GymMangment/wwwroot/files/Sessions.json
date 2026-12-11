@@ -1,0 +1,212 @@
+[
+  {
+    "Descripcion": "CrossFit WOD #1",
+    "Capacity": 20,
+    "StartDate": "2026-12-02T16:00:00",
+    "EndDate": "2026-12-02T17:30:00",
+    "TrainerId": 7
+  },
+  {
+    "Descripcion": "Nutrition Workshop #2",
+    "Capacity": 15,
+    "StartDate": "2026-10-17T10:00:00",
+    "EndDate": "2026-10-17T10:45:00",
+    "TrainerId": 2
+  },
+  {
+    "Descripcion": "HIIT Blast #3",
+    "Capacity": 20,
+    "StartDate": "2026-06-28T20:00:00",
+    "EndDate": "2026-06-28T21:00:00",
+    "TrainerId": 2
+  },
+  {
+    "Descripcion": "Advanced Weightlifting #4",
+    "Capacity": 30,
+    "StartDate": "2026-04-26T18:00:00",
+    "EndDate": "2026-04-26T19:30:00",
+    "TrainerId": 10
+  },
+  {
+    "Descripcion": "Beginner Yoga Flow #5",
+    "Capacity": 20,
+    "StartDate": "2026-01-20T16:00:00",
+    "EndDate": "2026-01-20T16:45:00",
+    "TrainerId": 9
+  },
+  {
+    "Descripcion": "Beginner Yoga Flow #6",
+    "Capacity": 30,
+    "StartDate": "2026-06-12T06:00:00",
+    "EndDate": "2026-06-12T06:45:00",
+    "TrainerId": 5
+  },
+  {
+    "Descripcion": "Functional Mobility #7",
+    "Capacity": 15,
+    "StartDate": "2026-02-05T06:00:00",
+    "EndDate": "2026-02-05T06:45:00",
+    "TrainerId": 7
+  },
+  {
+    "Descripcion": "Pilates Core #8",
+    "Capacity": 20,
+    "StartDate": "2026-07-15T17:00:00",
+    "EndDate": "2026-07-15T17:45:00",
+    "TrainerId": 7
+  },
+  {
+    "Descripcion": "Beginner Yoga Flow #9",
+    "Capacity": 15,
+    "StartDate": "2026-10-20T07:00:00",
+    "EndDate": "2026-10-20T07:45:00",
+    "TrainerId": 6
+  },
+  {
+    "Descripcion": "Nutrition Workshop #10",
+    "Capacity": 25,
+    "StartDate": "2026-01-22T07:00:00",
+    "EndDate": "2026-01-22T08:00:00",
+    "TrainerId": 10
+  },
+  {
+    "Descripcion": "Boxing Fundamentals #11",
+    "Capacity": 30,
+    "StartDate": "2026-10-15T18:00:00",
+    "EndDate": "2026-10-15T19:00:00",
+    "TrainerId": 8
+  },
+  {
+    "Descripcion": "Advanced Weightlifting #12",
+    "Capacity": 25,
+    "StartDate": "2026-06-14T07:00:00",
+    "EndDate": "2026-06-14T08:00:00",
+    "TrainerId": 2
+  },
+  {
+    "Descripcion": "Evening Cardio Burn #13",
+    "Capacity": 30,
+    "StartDate": "2026-11-10T06:00:00",
+    "EndDate": "2026-11-10T06:45:00",
+    "TrainerId": 9
+  },
+  {
+    "Descripcion": "Beginner Yoga Flow #14",
+    "Capacity": 20,
+    "StartDate": "2026-01-07T16:00:00",
+    "EndDate": "2026-01-07T16:45:00",
+    "TrainerId": 1
+  },
+  {
+    "Descripcion": "Evening Cardio Burn #15",
+    "Capacity": 15,
+    "StartDate": "2026-06-04T06:00:00",
+    "EndDate": "2026-06-04T07:00:00",
+    "TrainerId": 5
+  },
+  {
+    "Descripcion": "Functional Mobility #16",
+    "Capacity": 20,
+    "StartDate": "2026-07-18T10:00:00",
+    "EndDate": "2026-07-18T11:30:00",
+    "TrainerId": 3
+  },
+  {
+    "Descripcion": "Morning Strength Training #17",
+    "Capacity": 25,
+    "StartDate": "2026-07-28T06:00:00",
+    "EndDate": "2026-07-28T07:00:00",
+    "TrainerId": 2
+  },
+  {
+    "Descripcion": "Evening Cardio Burn #18",
+    "Capacity": 25,
+    "StartDate": "2026-06-19T18:00:00",
+    "EndDate": "2026-06-19T19:30:00",
+    "TrainerId": 2
+  },
+  {
+    "Descripcion": "Beginner Yoga Flow #19",
+    "Capacity": 30,
+    "StartDate": "2026-02-13T06:00:00",
+    "EndDate": "2026-02-13T07:00:00",
+    "TrainerId": 5
+  },
+  {
+    "Descripcion": "HIIT Blast #20",
+    "Capacity": 15,
+    "StartDate": "2026-12-12T07:00:00",
+    "EndDate": "2026-12-12T08:00:00",
+    "TrainerId": 8
+  },
+  {
+    "Descripcion": "Evening Cardio Burn #21",
+    "Capacity": 20,
+    "StartDate": "2026-10-13T20:00:00",
+    "EndDate": "2026-10-13T20:45:00",
+    "TrainerId": 7
+  },
+  {
+    "Descripcion": "Functional Mobility #22",
+    "Capacity": 10,
+    "StartDate": "2026-04-11T08:00:00",
+    "EndDate": "2026-04-11T08:45:00",
+    "TrainerId": 6
+  },
+  {
+    "Descripcion": "Beginner Yoga Flow #23",
+    "Capacity": 15,
+    "StartDate": "2026-09-07T17:00:00",
+    "EndDate": "2026-09-07T18:00:00",
+    "TrainerId": 9
+  },
+  {
+    "Descripcion": "Advanced Weightlifting #24",
+    "Capacity": 15,
+    "StartDate": "2026-03-09T10:00:00",
+    "EndDate": "2026-03-09T10:45:00",
+    "TrainerId": 2
+  },
+  {
+    "Descripcion": "Advanced Weightlifting #25",
+    "Capacity": 30,
+    "StartDate": "2026-03-25T19:00:00",
+    "EndDate": "2026-03-25T20:00:00",
+    "TrainerId": 2
+  },
+  {
+    "Descripcion": "Pilates Core #26",
+    "Capacity": 15,
+    "StartDate": "2026-11-19T17:00:00",
+    "EndDate": "2026-11-19T18:30:00",
+    "TrainerId": 8
+  },
+  {
+    "Descripcion": "CrossFit WOD #27",
+    "Capacity": 20,
+    "StartDate": "2026-02-16T19:00:00",
+    "EndDate": "2026-02-16T20:30:00",
+    "TrainerId": 8
+  },
+  {
+    "Descripcion": "CrossFit WOD #28",
+    "Capacity": 25,
+    "StartDate": "2026-01-12T20:00:00",
+    "EndDate": "2026-01-12T20:45:00",
+    "TrainerId": 10
+  },
+  {
+    "Descripcion": "HIIT Blast #29",
+    "Capacity": 10,
+    "StartDate": "2026-01-02T17:00:00",
+    "EndDate": "2026-01-02T18:00:00",
+    "TrainerId": 8
+  },
+  {
+    "Descripcion": "Advanced Weightlifting #30",
+    "Capacity": 30,
+    "StartDate": "2026-10-17T18:00:00",
+    "EndDate": "2026-10-17T19:00:00",
+    "TrainerId": 10
+  }
+]

@@ -1,0 +1,16 @@
+﻿namespace GymMangment.ViewModels.Session
+{
+    public class SessionIndexViewModel
+    {
+        public int Id { get; set; }
+        public string Description { get; set; } = default!;
+        public int Capacity { get; set; }
+        public DateTime StartDate { get; set; }
+        public DateTime EndDate { get; set; }
+        public string TrainerName { get; set; } = default!;
+        public string TimeRangeDisplay => $"{StartDate.ToShortTimeString()} - {EndDate.ToShortTimeString()}";
+        public string Status
+            => StartDate > DateTime.Now ? "Upcoming" : (EndDate > DateTime.Now ? "OnGoing" : "Completed");
+        public TimeSpan Duration => EndDate - StartDate;
+    }
+}
