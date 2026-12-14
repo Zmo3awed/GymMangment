@@ -61,7 +61,7 @@ namespace GymMangment.Repository.Classes
             return await SaveChangesAsync(ct);
         }
 
-        // Soft Delete: مفيش Remove، بنعلّم الـ Entity إنها اتحذفت والـ Query Filter بيخفيها
+        
         public async Task<int> DeleteAsync(T entity, CancellationToken ct)
         {
             if (_context.Entry(entity).State == EntityState.Detached)

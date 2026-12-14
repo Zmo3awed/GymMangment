@@ -1,9 +1,11 @@
 ﻿using GymMangment.Services.Interfaces;
 using GymMangment.ViewModels.Member;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 
 namespace GymMangment.Controllers
 {
+    [Authorize(Roles ="Owner,SuperAdmin")]
     public class MemberController : Controller
     {
         private readonly IMemberService _memberService;

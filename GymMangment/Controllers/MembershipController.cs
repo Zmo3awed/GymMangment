@@ -1,5 +1,6 @@
 ﻿using GymMangment.Services.Interfaces;
 using GymMangment.ViewModels.Membership;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.Rendering;
 using Microsoft.EntityFrameworkCore.Metadata.Internal;
@@ -8,6 +9,7 @@ using System.Runtime.CompilerServices;
 
 namespace GymMangment.Controllers
 {
+    [Authorize]
     public class MembershipController : Controller
     {
         private readonly IMembershipService _service;

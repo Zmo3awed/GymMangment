@@ -6,23 +6,24 @@ using System.Text.Json.Serialization;
 
 namespace GymMangment.DataSeeding
 {
-    public static class JsonSeeding 
+    public static class JsonSeeding
     {
-        public static async Task SeedingDataAsync<T>(GymContext _context , string fileName ,string folderName,ILogger<Program> logger, CancellationToken ct = default) where T : BaseEntitey
+        public static async Task SeedingDataAsync<T>(GymContext _context, string fileName, string folderName, ILogger<Program> logger, CancellationToken ct = default) where T : BaseEntitey
         {
             try
             {
 
-                var Objects = GetDataToSeeding<T>(fileName, folderName);
-                if (Objects.Count == 0)
-                    throw new Exception("No Data To Insert");
-                if (_context.Set<T>().Any<T>())
-                    throw new Exception("There is Data Alredy");
-                await _context.AddRangeAsync(Objects,ct);
-                logger.LogInformation($"{Objects.Count} - Seedid For {fileName}");
-                if(_context.ChangeTracker.HasChanges())
-                   await _context.SaveChangesAsync(ct);
+                if (!_context.Set<T>().Any<T>())
+                {
+                    var Objects = GetDataToSeeding<T>(fileName, folderName);
+                    if (Objects.Count == 0)
+                        throw new Exception("No Data To Insert");
 
+                    await _context.AddRangeAsync(Objects, ct);
+                    logger.LogInformation($"{Objects.Count} - Seedid For {fileName}");
+                    if (_context.ChangeTracker.HasChanges())
+                        await _context.SaveChangesAsync(ct);
+                }
             }
             catch (Exception ex)
             {
@@ -30,8 +31,10 @@ namespace GymMangment.DataSeeding
                 throw;
 
             }
-            
         }
+    
+            
+        
 
 
 

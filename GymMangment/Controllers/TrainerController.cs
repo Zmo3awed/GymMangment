@@ -2,11 +2,13 @@
 using GymMangment.Services.Classes;
 using GymMangment.Services.Interfaces;
 using GymMangment.ViewModels.Trainer;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using System.Runtime.InteropServices;
 
 namespace GymMangment.Controllers
 {
+    [Authorize(Roles = "SuperAdmin")]
     public class TrainerController : Controller
     {
         private readonly ITrainerService _service;

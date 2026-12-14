@@ -34,9 +34,13 @@ namespace GymMangment.Services.Classes
             }
             else
             {
-                membership.EndDate = now;
-                membership.UpdatedAt = now;
-                return await _repo.SaveEditedChangesAsync(ct) > 0;
+                if (membership.EndDate.Date > now)
+                {
+                    membership.EndDate = now;
+                    membership.UpdatedAt = now;
+                    return await _repo.SaveEditedChangesAsync(ct) > 0;
+                }
+                return false;
             }
 
         }
@@ -88,7 +92,7 @@ namespace GymMangment.Services.Classes
                 EndDate = DateOnly.FromDateTime(x.EndDate),
                 Id = x.Id,
                 Status = x.StartDate.Date > today ? "Upcoming" : (x.EndDate.Date > today && x.StartDate.Date <= today ? "Active" : "Expired"),
-                RemainingDays = (x.EndDate - x.StartDate).Days
+                RemainingDays = Math.Max(0, (x.EndDate - today).Days)
             });
             return model!;
         }

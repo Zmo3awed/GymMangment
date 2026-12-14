@@ -1,11 +1,13 @@
 ﻿using Microsoft.EntityFrameworkCore;
 using GymMangment.Entityes;
 using System.Reflection;
+using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
 
 
 namespace GymMangment.Contexts
 {
-    public class GymContext : DbContext
+    public class GymContext : IdentityDbContext<ApplicationUser>                                    /*DbContext*/ // We Use Identity Instade of Normal one To Could Handel Our New Tables But He Is Internally InhertFrom DbContext
+
     {
         /*
          * You Can not Put Connection String At Your Code 
@@ -16,10 +18,10 @@ namespace GymMangment.Contexts
 
         //}
         public GymContext(DbContextOptions options) : base(options) { }
-        
 
 
-        
+
+
 
         public DbSet<Member> Members { get; set; }
         public DbSet<Trainer> Trainers { get; set; }
@@ -31,6 +33,7 @@ namespace GymMangment.Contexts
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
+            base.OnModelCreating(modelBuilder);
             modelBuilder.ApplyConfigurationsFromAssembly(Assembly.GetExecutingAssembly());
 
         }

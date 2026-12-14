@@ -1,5 +1,6 @@
 using GymMangment.Contexts;
 using GymMangment.DataSeeding;
+using GymMangment.EmailHelper;
 using GymMangment.Entityes;
 using GymMangment.Extensions;
 using GymMangment.Mapper;
@@ -8,6 +9,7 @@ using GymMangment.Repository.Interfaces;
 using GymMangment.Repository.IRepositry;
 using GymMangment.Services.Classes;
 using GymMangment.Services.Interfaces;
+using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 using System.Threading.Tasks;
 
@@ -46,10 +48,30 @@ namespace GymMangment
             builder.Services.AddScoped<ISessionService, SessionService>();
             builder.Services.AddScoped<IHomeService, HomeService>();
             builder.Services.AddScoped<IAttachmentService, AttachmentService>();
+            builder.Services.AddTransient<IMailService, MailService>();
+            builder.Services.AddIdentity<ApplicationUser, IdentityRole>(options =>
+            {
+                options.User.RequireUniqueEmail = true;
+                options.Lockout.MaxFailedAccessAttempts = 4;
+                options.Lockout.DefaultLockoutTimeSpan = TimeSpan.FromMinutes(5);
+
+            }
+                )
+                .AddEntityFrameworkStores<GymContext>()
+                .AddDefaultTokenProviders(); // only configer that you need to make it manualy
+            // You Could Change Configrations 
+            builder.Services.Configure<DataProtectionTokenProviderOptions>
+                (
+                options =>
+                {
+                    options.TokenLifespan = TimeSpan.FromHours(2);
+                }
+                );
+            builder.Services.Configure<EmailSetting>(builder.Configuration.GetSection("EmailSetting"));
 
             var app = builder.Build();
 
-            //await app.MigratPendingAndSeedDataAsync();
+            await app.MigratPendingAndSeedDataAsync();
 
 
 
@@ -64,12 +86,14 @@ namespace GymMangment
             app.UseHttpsRedirection();
             app.UseRouting();
 
+            app.UseAuthentication();
+
             app.UseAuthorization();
 
             app.MapStaticAssets();
             app.MapControllerRoute(
                 name: "default",
-                pattern: "{controller=Home}/{action=Index}/{id?}")
+                pattern: "{controller=Account}/{action=Login}/{id?}")
                 .WithStaticAssets();
 
             app.Run();

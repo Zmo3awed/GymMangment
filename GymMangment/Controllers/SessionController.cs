@@ -1,13 +1,17 @@
 ﻿using GymMangment.Services.Interfaces;
 using GymMangment.ViewModels.Session;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.Rendering;
 using System.Threading.Tasks;
 
 namespace GymMangment.Controllers
 {
+    [Authorize]
+
     public class SessionController : Controller
     {
+
         private readonly ISessionService _sessionService;
 
         public SessionController(ISessionService sessionService)

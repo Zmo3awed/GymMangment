@@ -1,10 +1,13 @@
-using System.Diagnostics;
 using GymMangment.Models;
 using GymMangment.Services.Interfaces;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
+using System.Diagnostics;
 
 namespace GymMangment.Controllers
 {
+    [Authorize]
+
     public class HomeController : Controller
     {
         private readonly IHomeService _service;

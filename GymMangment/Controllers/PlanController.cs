@@ -6,12 +6,12 @@ using GymMangment.Entityes;
 using System.Diagnostics.Eventing.Reader;
 using GymMangment.Services.Interfaces;
 using GymMangment.ViewModels.Plan;
+using Microsoft.AspNetCore.Authorization;
 
 namespace GymMangment.Controllers
 
 {
-
-
+    [Authorize]
     public class PlanController : Controller
     {
         private readonly IPlanService _service;
@@ -62,6 +62,8 @@ namespace GymMangment.Controllers
         // 1] View Data / TempData
         // 2] ModelState
         // 3] ViewModel
+        [Authorize(Roles = "SuperAdmin")]
+
         public async Task<IActionResult> Edit([FromRoute] int id, EditPlanViewModel Updatedplan, CancellationToken ct)
         {
             // Check on ModelState
@@ -83,6 +85,7 @@ namespace GymMangment.Controllers
         }
         [HttpPost]
         [AutoValidateAntiforgeryToken]
+        [Authorize(Roles = "SuperAdmin")]
 
         public async Task<IActionResult> ToggelStatus([FromRoute] int id, CancellationToken ct)
         {

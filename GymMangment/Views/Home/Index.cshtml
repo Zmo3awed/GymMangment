@@ -9,7 +9,7 @@
 
 <section class="hero">
     <div>
-        <h1>Welcome back, @* @(User.Identity?.Name ?? *@ "Admin"@* ) *@</h1>
+        <h1>Welcome back,  @(User.Identity?.Name ?? "No User Name" )</h1>
         <p>Here is what is happening in the gym today.</p>
     </div>
     <div class="hero-actions">
@@ -81,8 +81,15 @@
                 </p>
             </div>
             <div class="quick">
-                <a asp-controller="Member" asp-action="Index"><i class="bi bi-people"></i> Members</a>
-                <a asp-controller="Trainer" asp-action="Index"><i class="bi bi-person-badge"></i> Trainers</a>
+                @if (User.IsInRole("SuperAdmin") || User.IsInRole("Owner"))
+                {
+
+                    <a asp-controller="Member" asp-action="Index"><i class="bi bi-people"></i> Members</a>
+                }
+                @if (User.IsInRole("SuperAdmin"))
+                {
+                    <a asp-controller="Trainer" asp-action="Index"><i class="bi bi-person-badge"></i> Trainers</a>
+                }
                 <a asp-controller="Plan" asp-action="Index"><i class="bi bi-tags"></i> Plans</a>
                 <a asp-controller="Membership" asp-action="Index"><i class="bi bi-card-checklist"></i> Memberships</a>
             </div>
