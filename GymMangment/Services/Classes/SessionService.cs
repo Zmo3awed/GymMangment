@@ -27,6 +27,8 @@ namespace GymMangment.Services.Classes
             if (model.StartDate < now || model.EndDate < model.StartDate) return false;
             if (!await _trainerRepo.AnyAsync(t => t.Id == model.TrainerId, ct)) return false;
             if (await _repo.AnyAsync(m => m.Id == model.Id, ct)) return false;
+            if (await _repo.AnyAsync(s => s.TrainerId == model.TrainerId
+                && s.StartDate < model.EndDate && s.EndDate > model.StartDate, ct)) return false;
 
 
             var entity = new Session()
@@ -119,6 +121,8 @@ namespace GymMangment.Services.Classes
 
             var session = await _repo.FirstOrDeafultAsync(m => m.Id == model.Id && m.StartDate > now && m.EndDate > m.StartDate, ct, true);
             if (session == null) return false;
+            if (await _repo.AnyAsync(s => s.Id != model.Id && s.TrainerId == model.TrainerId
+                && s.StartDate < model.EndDate && s.EndDate > model.StartDate, ct)) return false;
 
             session.EndDate = model.EndDate;
             session.StartDate = model.StartDate;

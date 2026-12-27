@@ -13,7 +13,7 @@ namespace GymMangment.ViewModels.Identity
         [DataType(DataType.Password)]   
         [Length(6,50,ErrorMessage = "Password Must Be At least 6 Char")]
         public string Password {  get; set; } = string.Empty;
-        [Display(Name = "Remeber Me")]
+        [Display(Name = "Remember Me")]
         public bool RememberMe { get; set; }
     }
 }

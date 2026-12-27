@@ -10,7 +10,7 @@
         public string TrainerName { get; set; } = default!;
         public string TimeRangeDisplay => $"{StartDate.ToShortTimeString()} - {EndDate.ToShortTimeString()}";
         public string Status
-            => StartDate > DateTime.Now ? "Upcoming" : (EndDate > DateTime.Now ? "OnGoing" : "Completed");
+            => StartDate > DateTime.Now ? "Upcoming" : (EndDate > DateTime.Now ? "Ongoing" : "Completed");
         public TimeSpan Duration => EndDate - StartDate;
     }
 }
