@@ -29,7 +29,7 @@ namespace GymMangment
             builder.Services.AddControllersWithViews();
             builder.Services.AddDbContext<GymContext>(
              op => op.UseSqlServer(
-                 builder.Configuration.GetConnectionString("DeafultConnection")
+                 builder.Configuration.GetConnectionString("DefaultConnection")
                  ));
 
 

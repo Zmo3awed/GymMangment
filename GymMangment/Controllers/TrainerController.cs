@@ -36,7 +36,7 @@ namespace GymMangment.Controllers
             var result = await _service.SaveTrainerAsync(model, ct);
             if (result)
             {
-                TempData["SucsessMessage"] = "Trainer Created Sucsessfuly";
+                TempData["SuccessMessage"] = "Trainer Created Sucsessfuly";
                 return RedirectToAction(nameof(Index));
             }
             else
